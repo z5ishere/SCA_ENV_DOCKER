@@ -30,6 +30,11 @@ RUN npm install -g solidity-code-metrics
 RUN curl --proto '=https' --tlsv1.3 https://sh.rustup.rs -sSf | sh -s -- -y && \
     curl --proto '=https' --tlsv1.2 -LsSf https://github.com/cyfrin/aderyn/releases/latest/download/aderyn-installer.sh | bash
 
+
+# Set git
+RUN git config --global user.email "test@test.com" &&   git config --global user.name "test"
+
+
 # 设置工作目录
 WORKDIR /workspace
 
